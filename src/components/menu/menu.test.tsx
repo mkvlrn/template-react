@@ -22,8 +22,10 @@ describe("menu", () => {
   it("should render navigation links", async () => {
     // Act
     expect.hasAssertions();
+
     renderMenu();
     await screen.findByRole("link", { name: "Home" });
+
     // Assert
     expect(screen.getByRole("link", { name: "Home" })).toHaveAttribute("href", "/");
     expect(screen.getByRole("link", { name: "Dogs!" })).toHaveAttribute("href", "/dogs");
@@ -33,6 +35,7 @@ describe("menu", () => {
   it("should apply the active link class", async () => {
     // Act
     expect.hasAssertions();
+
     renderMenu();
     // Assert
     for (const link of await screen.findAllByRole("link")) {

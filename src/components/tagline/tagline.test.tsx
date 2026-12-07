@@ -8,8 +8,10 @@ describe("tagline", () => {
   it("should render the component", () => {
     // Act
     expect.hasAssertions();
+
     render(<Tagline />);
     const tagline = screen.getByRole("heading");
+
     // Assert
     expect(tagline).toBeInTheDocument();
     expect(tagline).toHaveTextContent(

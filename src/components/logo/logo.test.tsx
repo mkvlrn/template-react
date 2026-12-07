@@ -8,8 +8,10 @@ describe("logo", () => {
   it("should render the component", () => {
     // Act
     expect.hasAssertions();
+
     render(<Logo />);
     const logo = screen.getByRole("img");
+
     // Assert
     expect(logo).toBeInTheDocument();
   });

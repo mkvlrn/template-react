@@ -8,8 +8,10 @@ describe("title", () => {
   it("should render the component", () => {
     // Act
     expect.hasAssertions();
+
     render(<Title />);
     const title = screen.getByRole("heading");
+
     // Assert
     expect(title).toBeInTheDocument();
     expect(title).toHaveTextContent("React TypeScript SPA");
